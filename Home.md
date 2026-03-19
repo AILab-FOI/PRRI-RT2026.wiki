@@ -10,10 +10,10 @@
 * Ciljana publika:
 
 # Igranje
-* Osnovne mehanike igre:
+* Osnovne mehanike igre: Pucačina u prvom licu, osnovne mehanike hodanja i okretanja po x-osi, pucanje i jednostavne zagonetke
 * Progresija igre: 
-* Izazovi i nagrade: 
-* Sučelje i korisničko iskustvo (UI/UX):
+* Izazovi i nagrade: Eliminacija neprijatelja, zagonetke, nadogradnja oružja
+* Sučelje i korisničko iskustvo (UI/UX): Izraženiji feedback u dešavanjima unutar igre (crvenilo ekrana tokom primanja štete, micanje glave tokom hodanja)
 
 # Priča i okruženje
 * Narativ: 
@@ -21,6 +21,9 @@
 * Likovi: Crveni štakori, zeleni štakor, Demon jazavac, Madrac
 
 # Vizuali
+* Vizualni stil:
+* Dizajn likova: 
+* Dizajn okružja:
 
 # Zvuk i glazba
 
