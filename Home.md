@@ -1,14 +1,24 @@
 # Game design document
-* Stak0ri i gl0davc1
-* 19.03.
-* 0.0001
+* Naslov igre: Stak0ri i gl0davc1
+* Datum: 19.03.
+* Inačica: 0.1
 * Članovi: Mislav Mlinarić, Ante Čerkez, Luka Cigić, Lara Budiša, Noa Holešek, Bartol Kolaković, Leo Simon
 
 # Sažetak
+* Koncept igre: Futuristički FPS inspiriran knjigom _Hitchhiker's guide to the galaxy_
+* Jedinstvenost:
+* Ciljana publika:
 
 # Igranje
+* Osnovne mehanike igre:
+* Progresija igre: 
+* Izazovi i nagrade: 
+* Sučelje i korisničko iskustvo (UI/UX):
 
 # Priča i okruženje
+* Narativ: 
+* Postavke svijeta:
+* Likovi: Crveni štakori, zeleni štakor, Demon jazavac, Madrac
 
 # Vizuali
 
@@ -21,3 +31,7 @@
 # Marketing i monetizacija
 
 # Dodaci
+* Reference: Hitchhiker's guide to the galaxy, Doom serijal, Kkrieger
+* Izvori i licence:
+* Riječnik: 0 je o a 1 je i
+* Dnevnik promjena: 
