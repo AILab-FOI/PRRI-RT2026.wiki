@@ -6,17 +6,17 @@
 
 # Sažetak
 * Koncept igre: Futuristički FPS inspiriran knjigom _Hitchhiker's guide to the galaxy_
-* Jedinstvenost:
-* Ciljana publika:
+* Jedinstvenost: spašavanje npc-jeva, te popravljanje broda uz normalan fps gameplay
+* Ciljana publika: studenti koji su upoznati sa knjigom _Hitchhiker's guide to the galaxy_
 
 # Igranje
 * Osnovne mehanike igre: Pucačina u prvom licu, osnovne mehanike hodanja i okretanja po x-osi, pucanje i jednostavne zagonetke
-* Progresija igre: 
+* Progresija igre: Skupljanje dijelova za popravak svemirskog broda
 * Izazovi i nagrade: Eliminacija neprijatelja, zagonetke, nadogradnja oružja
 * Sučelje i korisničko iskustvo (UI/UX): Izraženiji feedback u dešavanjima unutar igre (crvenilo ekrana tokom primanja štete, micanje glave tokom hodanja)
 
 # Priča i okruženje
-* Narativ: 
+* Narativ: Predsjednik galaksije popravlja svoj brod koji je zapeo
 * Postavke svijeta:
 * Likovi: Crveni štakori, zeleni štakor, Demon jazavac, Madrac
 
