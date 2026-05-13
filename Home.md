@@ -29,9 +29,11 @@
 
 # Tehnički opis
 
-# Plan razvoja - Planira se dodati nove neprijatelji te promjeniti dizajn svih resursa te kreirati nove nivoe koji više pašu novom stilu igre
+# Plan razvoja
+* Planira se dodati nove neprijatelji te promjeniti dizajn svih resursa te kreirati nove nivoe koji više pašu novom stilu igre
 
-# Marketing i monetizacija - Planira se provoditi marketing pokazivanjem igre poznanicima i ovisi o širenju riječi od osobe do osobe
+# Marketing i monetizacija
+* Planira se provoditi marketing pokazivanjem igre poznanicima i ovisi o širenju riječi od osobe do osobe
 
 # Dodaci
 * Reference: Hitchhiker's guide to the galaxy, Doom serijal, Kkrieger
