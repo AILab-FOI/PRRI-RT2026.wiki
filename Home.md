@@ -1,7 +1,7 @@
 # Game design document
 * Naslov igre: Stak0ri i gl0davc1
 * Datum: 19.03.
-* Inačica: 0.2
+* Inačica: 0.3
 * Članovi: Mislav Mlinarić, Ante Čerkez, Luka Cigić, Lara Budiša, Noa Holešek, Bartol Kolaković, Leo Simon
 
 # Sažetak
@@ -22,8 +22,8 @@
 
 # Vizuali
 * Vizualni stil:Jednostavan 2d pikselizirani stil sa većim izražajem na karakter inspiracije i radnje
-* Dizajn likova: 
-* Dizajn okružja:
+* Dizajn likova: Likovi su dizajnirani na jednostavan 2d pikseliziran stil sa više komičnim načinom dizajna
+* Dizajn okružja: Svemirski brod u kojem se radnja odvija, sci-fi pikseliziran stil
 
 # Zvuk i glazba
 
@@ -31,7 +31,7 @@
 
 # Plan razvoja - Planira se dodati nove neprijatelji te promjeniti dizajn svih resursa te kreirati nove nivoe koji više pašu novom stilu igre
 
-# Marketing i monetizacija
+# Marketing i monetizacija - Planira se provoditi marketing pokazivanjem igre poznanicima i ovisi o širenju riječi od osobe do osobe
 
 # Dodaci
 * Reference: Hitchhiker's guide to the galaxy, Doom serijal, Kkrieger
