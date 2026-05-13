@@ -28,6 +28,7 @@
 # Zvuk i glazba
 
 # Tehnički opis
+* first person shooter baziran na raytraceing kako bi se napravila iluzija 3d u 2d. Radi se na programskom jeziku python uz pomnoću pygames
 
 # Plan razvoja
 * Planira se dodati nove neprijatelji te promjeniti dizajn svih resursa te kreirati nove nivoe koji više pašu novom stilu igre
