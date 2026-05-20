@@ -16,7 +16,7 @@
 * Sučelje i korisničko iskustvo (UI/UX): Izraženiji feedback u dešavanjima unutar igre (crvenilo ekrana tokom primanja štete, micanje glave tokom hodanja)
 
 # Priča i okruženje
-* Narativ: Predsjednik galaksije popravlja svoj brod koji je oštećen nakon putovanja svemirom te su se različiti neprijatelji pojavili zbog togg kvara. Igrač je zadužen za to da popravi brod i pošalje neprijatelje u svoju dimenziju
+* Narativ: Predsjednik galaksije popravlja svoj brod koji je oštećen nakon putovanja svemirom te su se različiti neprijatelji pojavili zbog toga kvara. Igrač je zadužen za to da popravi brod i pošalje neprijatelje u svoju dimenziju
 * Postavke svijeta:Svemirski brog predsjednika i različiti dijelovi njega sa promjenama koje su se dogodile zbog kvara
 * Likovi: Crveni štakori, zeleni štakor, Demon jazavac, Madrac
 
