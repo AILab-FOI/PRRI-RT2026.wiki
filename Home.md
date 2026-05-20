@@ -1,7 +1,7 @@
 # Game design document
-* Naslov igre: Stak0ri i gl0davc1
+* Naslov igre: Pest control
 * Datum: 19.03.
-* Inačica: 0.3
+* Inačica: 0.4
 * Članovi: Mislav Mlinarić, Ante Čerkez, Luka Cigić, Lara Budiša, Noa Holešek, Bartol Kolaković, Leo Simon
 
 # Sažetak
